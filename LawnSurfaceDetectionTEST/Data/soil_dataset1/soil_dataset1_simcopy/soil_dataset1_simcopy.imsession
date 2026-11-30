@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ImagimobStudio version="0.9">
+  <Timeline id="66123e2f-b285-459d-aec3-d2ead34c7e19">
+    <Tracks>
+      <Track name="image" type="imagejpg">
+        <PayloadFile>soil_dataset1_simcopy.jpg</PayloadFile>
+        <Shape />
+      </Track>
+      <Track name="label" type="labelxml">
+        <PayloadFile>soil_dataset1_simcopy.labelxml</PayloadFile>
+        <Shape />
+      </Track>
+    </Tracks>
+  </Timeline>
+</ImagimobStudio>
