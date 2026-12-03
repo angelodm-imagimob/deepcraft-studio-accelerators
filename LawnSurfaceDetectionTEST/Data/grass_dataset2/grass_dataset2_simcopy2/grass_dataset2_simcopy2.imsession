@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ImagimobStudio version="0.9">
+  <Timeline id="3adbaf7e-9659-4f35-b54c-82ea7930eea2">
+    <Tracks>
+      <Track name="image" type="imagejpg">
+        <PayloadFile>grass_dataset2_simcopy2.jpg</PayloadFile>
+        <Shape />
+      </Track>
+      <Track name="label" type="labelxml">
+        <PayloadFile>grass_dataset2_simcopy2.labelxml</PayloadFile>
+        <Shape />
+      </Track>
+    </Tracks>
+  </Timeline>
+</ImagimobStudio>
