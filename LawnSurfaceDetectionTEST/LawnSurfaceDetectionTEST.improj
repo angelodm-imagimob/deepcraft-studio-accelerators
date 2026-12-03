@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <ImagimobStudio version="1.1.0">
   <Job id="03331601-a6db-11f1-a76a-75a4e3d54ecc" />
   <ProjectType>ObjectDetection</ProjectType>
@@ -115,10 +115,32 @@
           <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">flower_dataset1</CustomColumnValue>
         </CustomColumnValues>
       </Session>
+      <Session name="flower_dataset1_simcopy2" sessionId="99b90b72-4761-458a-b962-f816c79d3d44" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[512,512,3]" samplerate="0" modified="5250921979263471783">/Data/flower_dataset1/flower_dataset1_simcopy2/flower_dataset1_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/flower_dataset1/flower_dataset1_simcopy2/flower_dataset1_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921979431209394">/Data/flower_dataset1/flower_dataset1_simcopy2/flower_dataset1_simcopy2.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">flower</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">flower_dataset1</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
       <Session name="flower_dataset2_simcopy" sessionId="a1e6d5af-cfdf-42cb-a54c-7f8680c2e8f1" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
         <DataFile shape="[224,224,3]" samplerate="0" modified="5250921979647685370">/Data/flower_dataset2/flower_dataset2_simcopy/flower_dataset2_simcopy.jpg</DataFile>
         <SessionFile>/Data/flower_dataset2/flower_dataset2_simcopy/flower_dataset2_simcopy.imsession</SessionFile>
         <LabelFile modified="5250921979702516135">/Data/flower_dataset2/flower_dataset2_simcopy/flower_dataset2_simcopy.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">flower</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">flower_dataset2</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
+      <Session name="flower_dataset2_simcopy2" sessionId="78680ba7-5f8f-4e7b-9bb6-7128a9a20e00" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[224,224,3]" samplerate="0" modified="5250921979647685370">/Data/flower_dataset2/flower_dataset2_simcopy2/flower_dataset2_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/flower_dataset2/flower_dataset2_simcopy2/flower_dataset2_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921979702516135">/Data/flower_dataset2/flower_dataset2_simcopy2/flower_dataset2_simcopy2.labelxml</LabelFile>
         <Labels>
           <Label count="1" length="0">flower</Label>
         </Labels>
@@ -137,10 +159,32 @@
           <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">grass_dataset1</CustomColumnValue>
         </CustomColumnValues>
       </Session>
+      <Session name="grass_dataset1_simcopy2" sessionId="7dc518f6-a942-45d9-b205-ab1a4aa67f04" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[640,640,3]" samplerate="0" modified="5250921151143373012">/Data/grass_dataset1/grass_dataset1_simcopy2/grass_dataset1_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/grass_dataset1/grass_dataset1_simcopy2/grass_dataset1_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921151428515811">/Data/grass_dataset1/grass_dataset1_simcopy2/grass_dataset1_simcopy2.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">grass</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">grass_dataset1</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
       <Session name="grass_dataset2_simcopy" sessionId="58c895b5-49ee-4dec-9a49-2ab24171b640" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
         <DataFile shape="[640,640,3]" samplerate="0" modified="5250881459724453042">/Data/grass_dataset2/grass_dataset2_simcopy/grass_dataset2_simcopy.jpg</DataFile>
         <SessionFile>/Data/grass_dataset2/grass_dataset2_simcopy/grass_dataset2_simcopy.imsession</SessionFile>
         <LabelFile modified="5250881459763539269">/Data/grass_dataset2/grass_dataset2_simcopy/grass_dataset2_simcopy.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">grass</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">grass_dataset2</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
+      <Session name="grass_dataset2_simcopy2" sessionId="7329419a-9bcf-4422-988e-2bd29aff7709" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[640,640,3]" samplerate="0" modified="5250881459724453042">/Data/grass_dataset2/grass_dataset2_simcopy2/grass_dataset2_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/grass_dataset2/grass_dataset2_simcopy2/grass_dataset2_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250881459763539269">/Data/grass_dataset2/grass_dataset2_simcopy2/grass_dataset2_simcopy2.labelxml</LabelFile>
         <Labels>
           <Label count="1" length="0">grass</Label>
         </Labels>
@@ -159,6 +203,17 @@
           <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">road_dataset1</CustomColumnValue>
         </CustomColumnValues>
       </Session>
+      <Session name="road_dataset1_simcopy2" sessionId="1b268113-1cb1-4f34-8664-ed1b571b041e" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[240,360,3]" samplerate="0" modified="5250921182231845023">/Data/road_dataset1/dry_asphalt_severe/road_dataset1_simcopy2/road_dataset1_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/road_dataset1/dry_asphalt_severe/road_dataset1_simcopy2/road_dataset1_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921211639598500">/Data/road_dataset1/dry_asphalt_severe/road_dataset1_simcopy2/road_dataset1_simcopy2.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">road</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">road_dataset1</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
       <Session name="soil_dataset1_simcopy" sessionId="5463db8c-c905-4c85-9808-225b9da34af8" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
         <DataFile shape="[640,640,3]" samplerate="0" modified="5250921160333531009">/Data/soil_dataset1/soil_dataset1_simcopy/soil_dataset1_simcopy.jpg</DataFile>
         <SessionFile>/Data/soil_dataset1/soil_dataset1_simcopy/soil_dataset1_simcopy.imsession</SessionFile>
@@ -170,10 +225,32 @@
           <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">soil_dataset1</CustomColumnValue>
         </CustomColumnValues>
       </Session>
+      <Session name="soil_dataset1_simcopy2" sessionId="774e5a92-1428-472f-b0cb-5694852eb295" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[640,640,3]" samplerate="0" modified="5250921160333531009">/Data/soil_dataset1/soil_dataset1_simcopy2/soil_dataset1_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/soil_dataset1/soil_dataset1_simcopy2/soil_dataset1_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921160592225161">/Data/soil_dataset1/soil_dataset1_simcopy2/soil_dataset1_simcopy2.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">soil</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">soil_dataset1</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
       <Session name="soil_dataset2_simcopy" sessionId="e8a802fd-19cb-4fb0-9926-94c62d603cbb" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
         <DataFile shape="[500,500,3]" samplerate="0" modified="5250921161021559093">/Data/soil_dataset2/soil_dataset2_simcopy/soil_dataset2_simcopy.jpg</DataFile>
         <SessionFile>/Data/soil_dataset2/soil_dataset2_simcopy/soil_dataset2_simcopy.imsession</SessionFile>
         <LabelFile modified="5250921161183088561">/Data/soil_dataset2/soil_dataset2_simcopy/soil_dataset2_simcopy.labelxml</LabelFile>
+        <Labels>
+          <Label count="1" length="0">soil</Label>
+        </Labels>
+        <CustomColumnValues>
+          <CustomColumnValue columnId="ec78202c-eac4-4817-b08f-25dbdab37766">soil_dataset2</CustomColumnValue>
+        </CustomColumnValues>
+      </Session>
+      <Session name="soil_dataset2_simcopy2" sessionId="de9110ee-a173-4793-a01a-52363f5e70aa" originalSessionId="00000000-0000-0000-0000-000000000000" ownerLocked="False" labelTrack="label" dataTrack="image" tags="None">
+        <DataFile shape="[500,500,3]" samplerate="0" modified="5250921161021559093">/Data/soil_dataset2/soil_dataset2_simcopy2/soil_dataset2_simcopy2.jpg</DataFile>
+        <SessionFile>/Data/soil_dataset2/soil_dataset2_simcopy2/soil_dataset2_simcopy2.imsession</SessionFile>
+        <LabelFile modified="5250921161183088561">/Data/soil_dataset2/soil_dataset2_simcopy2/soil_dataset2_simcopy2.labelxml</LabelFile>
         <Labels>
           <Label count="1" length="0">soil</Label>
         </Labels>
