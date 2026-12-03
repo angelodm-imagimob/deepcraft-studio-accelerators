@@ -1,4 +1,4 @@
-# Lawn Surface Detection TESTTTTTTTT TESSSTTESTSTSTTTEESSST NEW NEW
+# Lawn Surface Detection TEST NEW
 
 This project is designed to work exclusively with DEEPCRAFT™ Studio. Download it from [here](https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio)
 
